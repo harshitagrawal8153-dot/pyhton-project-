@@ -260,4 +260,4 @@ def run_server(host: str = "127.0.0.1", port: int | None = None) -> None:
 
 
 if __name__ == "__main__":
-    run_server()
+    #run_server()
