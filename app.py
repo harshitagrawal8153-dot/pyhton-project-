@@ -247,17 +247,17 @@ class CampusRideHandler(BaseHTTPRequestHandler):
         self.send_error(404, "Not Found")
 
 
-def run_server(host: str = "127.0.0.1", port: int | None = None) -> None:
-    listen_port = port if port is not None else int(os.environ.get("PORT", "8000"))
-    server = ThreadingHTTPServer((host, listen_port), CampusRideHandler)
-    print(f"CampusRide Python server running at http://{host}:{listen_port}")
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        pass
-    finally:
-        server.server_close()
+# def run_server(host: str = "127.0.0.1", port: int | None = None) -> None:
+#     listen_port = port if port is not None else int(os.environ.get("PORT", "8000"))
+#     server = ThreadingHTTPServer((host, listen_port), CampusRideHandler)
+#     print(f"CampusRide Python server running at http://{host}:{listen_port}")
+#     try:
+#         server.serve_forever()
+#     except KeyboardInterrupt:
+#         pass
+#     finally:
+#         server.server_close()
 
 
-if __name__ == "__main__":
-    #run_server()
+# if __name__ == "__main__":
+#     run_server()
